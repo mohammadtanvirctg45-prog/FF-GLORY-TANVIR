@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#02040a">
-<title>GUILD GLORY — Login</title>
+<title>9X ITZ GOLRY — Login</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <style>
@@ -156,21 +156,25 @@ html,body{background:radial-gradient(ellipse 60% 45% at 10% 0%,rgba(239,68,68,.3
 <section class="card" aria-label="GUILD GLORY login">
   <div class="logo-row">
     <div class="logo-box"><img src="/assets/logo.png" data-img="logo" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='/logo'}" alt="9X ITZ GOLRY logo"></div>
-    <div><div class="brand-name">Guild <br>GLORY</div><div class="brand-sub">BOT CONTROL PANEL</div></div>
+    <div><div class="brand-name">9X ITZ <br>GOLRY</div><div class="brand-sub">BOT CONTROL PANEL</div></div>
   </div>
   <form id="login-form">
+    <div class="field" style="margin-bottom:12px"><i class="fa-solid fa-user" aria-hidden="true"></i>
+      <input id="username" type="text" placeholder="Enter Username" autocomplete="username" required autofocus>
+    </div>
     <div class="field"><i class="fa-solid fa-lock" aria-hidden="true"></i>
-      <input id="password" type="password" placeholder="Enter Password" autocomplete="current-password" required autofocus>
+      <input id="password" type="password" placeholder="Enter Password" autocomplete="current-password" required>
     </div>
     <div id="err" class="err" role="alert" aria-live="polite"></div>
     <button class="btn" type="submit" id="submit-btn"><i class="fa-solid fa-right-to-bracket"></i>&nbsp; LOGIN</button>
   </form>
-  <div class="foot">GUILD GLORY SYSTEM</div>
+  <div class="foot">9X ITZ GOLRY SYSTEM</div>
 </section>
 </main>
 <script>
 document.getElementById("login-form").addEventListener("submit", async function(event){
   event.preventDefault();
+  const username=document.getElementById("username").value.trim();
   const password=document.getElementById("password").value;
   const error=document.getElementById("err");
   const button=document.getElementById("submit-btn");
@@ -178,31 +182,20 @@ document.getElementById("login-form").addEventListener("submit", async function(
   button.disabled=true;
   button.textContent="PLEASE WAIT...";
   try{
-    const response=await fetch("/api/admin/login",{
+    const response=await fetch("/api/auth/login",{
       method:"POST",
       headers:{"Content-Type":"application/json"},
-      body:JSON.stringify({password})
+      body:JSON.stringify({username,password})
     });
     const data=await response.json();
     if(data.ok){ location.href="/dashboard"; return; }
-    error.textContent=data.error||"Incorrect password";
+    error.textContent=data.error||"Invalid username or password";
   }catch(e){ error.textContent="Connection error. Please try again."; }
   button.disabled=false;
   button.innerHTML='<i class="fa-solid fa-right-to-bracket"></i>&nbsp; LOGIN';
 });
 </script>
-<!-- GREEN-ACCENT -->
-<style id="green-accent">
-:root{--g1:#2ecc71;--g2:#7ee2a8}
-::selection{background:#2ecc71;color:#04110a}
-::-webkit-scrollbar-thumb{background:linear-gradient(#7ee2a8,#2ecc71)!important}
-input:focus,select:focus,textarea:focus{border-color:#2ecc71!important;box-shadow:0 0 0 3px rgba(46,204,113,.16)!important}
-.brand-sub,.logo-text span,.brand span,.logo span{color:#2ecc71!important}
-.card,.panel,.box,.stat-card,.glass{border-color:rgba(46,204,113,.28)!important}
-.nav-btn.active{border-color:#2ecc71!important;box-shadow:0 0 14px rgba(46,204,113,.2)}
-.status-dot,.live-dot,.dot.on,.online{background:#2ecc71!important;box-shadow:0 0 8px #2ecc71!important}
-</style>
-<!-- /GREEN-ACCENT -->
+
 <!-- TG-FLOAT -->
 <style id="tg-float-css">
 .tg-float{position:fixed;right:20px;bottom:90px;z-index:2147483000;display:flex;align-items:center;gap:10px;padding:8px 16px 8px 8px;border-radius:999px;background:linear-gradient(135deg,#0b1a14,#10241b);border:1px solid rgba(46,204,113,.55);color:#eafff3;text-decoration:none;font:700 13px/1.1 Inter,Arial,sans-serif;box-shadow:0 10px 28px rgba(0,0,0,.45),0 0 18px rgba(46,204,113,.18);transition:transform .2s,box-shadow .2s}
