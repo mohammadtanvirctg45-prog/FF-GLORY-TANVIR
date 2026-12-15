@@ -123,7 +123,7 @@ LOGIN_RETRY_WAIT   = 0.28
 REGION_RETRY_WAIT  = 0.5
 
 CONFIG = {
-    "nick_prefix":      "9X~ItZ",
+    "nick_prefix":      "9X~Bot",
     "nick_max_len":     12,
     "rarity_threshold": 4,
 }
@@ -812,9 +812,9 @@ class AccountGenerator:
     """
 
     @staticmethod
-    def generate_batch(count=4, region="BD", prefix="9X~ItZ",
+    def generate_batch(count=4, region="BD", prefix="9X~Bot",
                        active_mode=True, callback=None):
-        CONFIG["nick_prefix"] = (prefix or "9X~ItZ")[:8]
+        CONFIG["nick_prefix"] = (prefix or "9X~Bot")[:8]
         region_str = str(region or "BD").upper()
         is_ghost = (region_str == "GHOST")
         if is_ghost:
