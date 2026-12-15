@@ -11,9 +11,9 @@
 *{box-sizing:border-box;margin:0;padding:0;font-family:Inter,Arial,sans-serif}
 html,body{min-height:100%;width:100%}
 body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:22px;color:#ffffff;
-background:radial-gradient(ellipse at 12% 8%,rgba(112,179,255,.16),transparent 38%),radial-gradient(ellipse at 90% 12%,rgba(31,94,255,.19),transparent 38%),linear-gradient(145deg,#0b0e17,#0f1625 54%,#0a0d15)}
+background:radial-gradient(ellipse at 12% 8%,rgba(248,113,113,.16),transparent 38%),radial-gradient(ellipse at 90% 12%,rgba(239,68,68,.19),transparent 38%),linear-gradient(145deg,#0b0e17,#0f1625 54%,#0a0d15)}
 .layout{width:min(100%,900px);display:flex;align-items:center;justify-content:center;gap:26px}
-.card{width:100%;max-width:385px;padding:34px 30px 27px;border:1px solid rgba(31,94,255,.8);border-radius:29px;background:linear-gradient(145deg,rgba(16,25,44,.97),rgba(12,16,26,.98));box-shadow:0 24px 70px rgba(0,0,0,.4),0 0 28px rgba(31,94,255,.08);backdrop-filter:blur(18px)}
+.card{width:100%;max-width:385px;padding:34px 30px 27px;border:1px solid rgba(239,68,68,.8);border-radius:29px;background:linear-gradient(145deg,rgba(16,25,44,.97),rgba(12,16,26,.98));box-shadow:0 24px 70px rgba(0,0,0,.4),0 0 28px rgba(239,68,68,.08);backdrop-filter:blur(18px)}
 .logo-row{display:flex;align-items:center;gap:14px;margin-bottom:29px}
 .logo-box{width:72px;height:72px;flex:0 0 72px;border-radius:17px;overflow:hidden;background:#000000;border:1px solid rgba(255,255,255,.25);box-shadow:0 8px 24px rgba(0,0,0,.35)}
 .logo-box img{width:100%;height:100%;object-fit:contain;display:block}
@@ -21,27 +21,27 @@ background:radial-gradient(ellipse at 12% 8%,rgba(112,179,255,.16),transparent 3
 .brand-sub{margin-top:5px;color:#6699ff;font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
 .field{position:relative;margin:0 0 25px}
 .field i{position:absolute;left:17px;top:50%;transform:translateY(-50%);color:#d3d9e3;font-size:16px}
-.field input{width:100%;height:66px;padding:0 17px 0 49px;border-radius:15px;border:1px solid rgba(112,179,255,.2);outline:none;background:rgba(9,11,17,.76);color:#ffffff;font-size:17px;letter-spacing:1px;transition:.2s}
+.field input{width:100%;height:66px;padding:0 17px 0 49px;border-radius:15px;border:1px solid rgba(248,113,113,.2);outline:none;background:rgba(9,11,17,.76);color:#ffffff;font-size:17px;letter-spacing:1px;transition:.2s}
 .field input::placeholder{color:#9daac1;letter-spacing:0}
-.field input:focus{border-color:#70b3ff;box-shadow:0 0 0 3px rgba(112,179,255,.12)}
+.field input:focus{border-color:#f87171;box-shadow:0 0 0 3px rgba(248,113,113,.12)}
 .btn{width:100%;height:70px;border:1px solid rgba(255,255,255,.6);border-radius:16px;background:linear-gradient(110deg,#ffffff,#ffffff);color:#0f1524;font-size:15px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.2);transition:transform .2s,filter .2s}
 .btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
 .btn:disabled{opacity:.7;cursor:wait;transform:none}
-.err{min-height:19px;margin:-13px 0 12px;text-align:center;color:#1f5eff;font-size:12px;font-weight:700}
+.err{min-height:19px;margin:-13px 0 12px;text-align:center;color:#ef4444;font-size:12px;font-weight:700}
 .foot{margin-top:26px;padding-top:18px;border-top:1px solid rgba(102,153,255,.18);text-align:center;color:#d3d9e3;font-size:10px;font-weight:800;letter-spacing:2px}
-.support{max-width:260px;color:#70b3ff;font-size:17px;line-height:1.6}
+.support{max-width:260px;color:#f87171;font-size:17px;line-height:1.6}
 .support a{color:inherit;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:650px){body{padding:18px}.layout{display:block}.card{margin:0 auto}.support{display:none}}
 @media(max-width:390px){.card{padding:29px 22px 24px}.brand-name{font-size:21px}.logo-box{width:64px;height:64px;flex-basis:64px}}
 </style>
 <style id="bwb-theme">/* Black · White · Blue theme */
-:root{--bg:#02040a;--blue:#1f5eff;--blue2:#3381ff;--blue3:#70b3ff}
-html,body{background:radial-gradient(ellipse 60% 45% at 10% 0%,rgba(31,94,255,.34),transparent 70%),radial-gradient(ellipse 45% 40% at 94% 8%,rgba(112,179,255,.16),transparent 70%),radial-gradient(ellipse 70% 45% at 50% 112%,rgba(31,94,255,.24),transparent 70%),linear-gradient(165deg,#02040a 0%,#061126 48%,#010208 100%) !important;background-attachment:fixed !important;color:#fff}
-::selection{background:#1f5eff;color:#fff}
-::-webkit-scrollbar-thumb{background:#1f5eff}
-.btn-gold,.lg-btn,.launch-btn,.btn-restart,.notice-btn,.btn.primary,.btn-violet{background:linear-gradient(110deg,#1f5eff 0%,#3381ff 60%,#70b3ff 100%) !important;color:#ffffff !important;border:0 !important;box-shadow:0 10px 30px rgba(31,94,255,.38),inset 0 1px 0 rgba(255,255,255,.28) !important}
+:root{--bg:#02040a;--blue:#ef4444;--blue2:#3381ff;--blue3:#f87171}
+html,body{background:radial-gradient(ellipse 60% 45% at 10% 0%,rgba(239,68,68,.34),transparent 70%),radial-gradient(ellipse 45% 40% at 94% 8%,rgba(248,113,113,.16),transparent 70%),radial-gradient(ellipse 70% 45% at 50% 112%,rgba(239,68,68,.24),transparent 70%),linear-gradient(165deg,#02040a 0%,#061126 48%,#010208 100%) !important;background-attachment:fixed !important;color:#fff}
+::selection{background:#ef4444;color:#fff}
+::-webkit-scrollbar-thumb{background:#ef4444}
+.btn-gold,.lg-btn,.launch-btn,.btn-restart,.notice-btn,.btn.primary,.btn-violet{background:linear-gradient(110deg,#ef4444 0%,#3381ff 60%,#f87171 100%) !important;color:#ffffff !important;border:0 !important;box-shadow:0 10px 30px rgba(239,68,68,.38),inset 0 1px 0 rgba(255,255,255,.28) !important}
 .btn-gold:hover,.lg-btn:hover,.launch-btn:hover{filter:brightness(1.12)}
-.nav-btn.active{background:linear-gradient(135deg,rgba(31,94,255,.55),rgba(51,129,255,.22)) !important;color:#fff !important;border-color:#3381ff !important}
+.nav-btn.active{background:linear-gradient(135deg,rgba(239,68,68,.55),rgba(51,129,255,.22)) !important;color:#fff !important;border-color:#3381ff !important}
 </style>
 <style id="login-anim">
 @keyframes lgCardIn{from{opacity:0;transform:translateY(30px) scale(.95);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
@@ -50,23 +50,23 @@ html,body{background:radial-gradient(ellipse 60% 45% at 10% 0%,rgba(31,94,255,.3
 @keyframes lgOrb2{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(-80px,-40px,0) scale(1.2)}}
 @keyframes lgRing{to{transform:rotate(360deg)}}
 @keyframes lgShimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
-@keyframes lgBorder{0%,100%{box-shadow:0 24px 70px rgba(0,0,0,.4),0 0 24px rgba(31,94,255,.12)}50%{box-shadow:0 24px 70px rgba(0,0,0,.4),0 0 46px rgba(51,129,255,.34)}}
+@keyframes lgBorder{0%,100%{box-shadow:0 24px 70px rgba(0,0,0,.4),0 0 24px rgba(239,68,68,.12)}50%{box-shadow:0 24px 70px rgba(0,0,0,.4),0 0 46px rgba(51,129,255,.34)}}
 @keyframes lgSweep{0%{left:-60%}55%,100%{left:130%}}
 @keyframes lgRise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @keyframes lgShake{0%,100%{transform:translateX(0)}20%{transform:translateX(-7px)}40%{transform:translateX(7px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
 @keyframes lgPart{0%{transform:translate3d(0,0,0);opacity:0}15%{opacity:.8}100%{transform:translate3d(var(--dx),-105vh,0);opacity:0}}
 .bg-fx{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
 .bg-fx .orb{position:absolute;border-radius:50%;filter:blur(70px);will-change:transform}
-.bg-fx .o1{width:340px;height:340px;left:-80px;top:-60px;background:rgba(31,94,255,.42);animation:lgOrb1 14s ease-in-out infinite}
-.bg-fx .o2{width:380px;height:380px;right:-100px;bottom:-90px;background:rgba(112,179,255,.28);animation:lgOrb2 17s ease-in-out infinite}
-.bg-fx .p{position:absolute;bottom:-12px;width:5px;height:5px;border-radius:50%;background:#70b3ff;box-shadow:0 0 10px #70b3ff;opacity:0;animation:lgPart linear infinite}
+.bg-fx .o1{width:340px;height:340px;left:-80px;top:-60px;background:rgba(239,68,68,.42);animation:lgOrb1 14s ease-in-out infinite}
+.bg-fx .o2{width:380px;height:380px;right:-100px;bottom:-90px;background:rgba(248,113,113,.28);animation:lgOrb2 17s ease-in-out infinite}
+.bg-fx .p{position:absolute;bottom:-12px;width:5px;height:5px;border-radius:50%;background:#f87171;box-shadow:0 0 10px #f87171;opacity:0;animation:lgPart linear infinite}
 .layout{position:relative;z-index:1}
 .card{animation:lgCardIn .8s cubic-bezier(.2,.8,.2,1) both,lgBorder 4.5s ease-in-out 1s infinite}
 .logo-box{position:relative;overflow:visible!important;animation:lgFloat 4s ease-in-out infinite}
 .logo-box img{border-radius:16px}
-.logo-box::before{content:"";position:absolute;inset:-5px;border-radius:21px;border:2px solid transparent;border-top-color:#70b3ff;border-right-color:rgba(51,129,255,.6);animation:lgRing 3s linear infinite;pointer-events:none}
+.logo-box::before{content:"";position:absolute;inset:-5px;border-radius:21px;border:2px solid transparent;border-top-color:#f87171;border-right-color:rgba(51,129,255,.6);animation:lgRing 3s linear infinite;pointer-events:none}
 .logo-row{animation:lgRise .7s .15s both}
-.brand-name{background:linear-gradient(100deg,#fff 30%,#70b3ff 50%,#fff 70%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:lgShimmer 4.5s linear infinite}
+.brand-name{background:linear-gradient(100deg,#fff 30%,#f87171 50%,#fff 70%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:lgShimmer 4.5s linear infinite}
 .field{animation:lgRise .6s .3s both}
 .err{animation:lgRise .6s .4s both}
 .btn{position:relative;overflow:hidden;animation:lgRise .6s .45s both}
@@ -74,7 +74,7 @@ html,body{background:radial-gradient(ellipse 60% 45% at 10% 0%,rgba(31,94,255,.3
 .btn:not(:disabled):hover{transform:translateY(-2px) scale(1.01)}
 .btn:not(:disabled):active{transform:scale(.97)}
 .field i{transition:color .25s,transform .25s}
-.field:focus-within i{color:#70b3ff;transform:translateY(-50%) scale(1.15)}
+.field:focus-within i{color:#f87171;transform:translateY(-50%) scale(1.15)}
 .field input{transition:border-color .25s,box-shadow .25s,background .25s}
 .field input:focus{background:rgba(14,22,40,.9)}
 .foot{animation:lgRise .6s .55s both}
@@ -88,8 +88,8 @@ html,body{background:radial-gradient(ellipse 60% 45% at 10% 0%,rgba(31,94,255,.3
 .card::before{content:"";position:absolute;inset:-2px;border-radius:31px;padding:2px;pointer-events:none;background:conic-gradient(from var(--lgA),transparent 0 62%,#3381ff 78%,#ffffff 90%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:lgSpin 3.6s linear infinite}
 .brand-name{animation:lgShimmer 4.5s linear infinite,lgTitle 5s ease-in-out infinite}
 .brand-sub{position:relative;padding-left:14px}
-.brand-sub::before{content:"";position:absolute;left:0;top:50%;width:7px;height:7px;margin-top:-3.5px;border-radius:50%;background:#70b3ff;box-shadow:0 0 10px #70b3ff;animation:lgDot 1.6s ease-in-out infinite}
-.field input:focus{box-shadow:0 0 0 3px rgba(112,179,255,.18),0 0 22px rgba(51,129,255,.35)}
+.brand-sub::before{content:"";position:absolute;left:0;top:50%;width:7px;height:7px;margin-top:-3.5px;border-radius:50%;background:#f87171;box-shadow:0 0 10px #f87171;animation:lgDot 1.6s ease-in-out infinite}
+.field input:focus{box-shadow:0 0 0 3px rgba(248,113,113,.18),0 0 22px rgba(51,129,255,.35)}
 </style>
 <script id="img-loader">
 /* ছবি লোডার: images.json বা images.txt থেকে ছবির লিংক নিয়ে সব লোগো/ছবির জায়গায় বসায়।
@@ -155,7 +155,7 @@ html,body{background:radial-gradient(ellipse 60% 45% at 10% 0%,rgba(31,94,255,.3
 <main class="layout">
 <section class="card" aria-label="GUILD GLORY login">
   <div class="logo-row">
-    <div class="logo-box"><img src="/assets/logo.jpg" data-img="logo" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='/logo'}" alt="ItZ TAnviR logo"></div>
+    <div class="logo-box"><img src="/assets/logo.png" data-img="logo" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='/logo'}" alt="9X ITZ GOLRY logo"></div>
     <div><div class="brand-name">Guild <br>GLORY</div><div class="brand-sub">BOT CONTROL PANEL</div></div>
   </div>
   <form id="login-form">
@@ -214,5 +214,82 @@ input:focus,select:focus,textarea:focus{border-color:#2ecc71!important;box-shado
 </style>
 <a class="tg-float" href="https://t.me/itz_tanvir" target="_blank" rel="noopener noreferrer" aria-label="Open Telegram"><span class="tg-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 3.2 18.4 20c-.2 1.2-.9 1.5-1.8.9l-5-3.7-2.4 2.3c-.3.3-.6.6-1.2.6l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L5.6 13.6.7 12c-1.1-.3-1.1-1.1.2-1.6L20 3c.9-.3 1.7.2 1.6.2z"/></svg></span><span class="tg-tx">Telegram<small>Chat with us</small></span></a>
 <!-- /TG-FLOAT -->
+
+<style id="itz-pro-red-design">
+  :root{
+    --bg:#080305!important;--card:#13070a!important;--line:rgba(239,68,68,.26)!important;--line2:#ef4444!important;
+    --gold:#ef4444!important;--gold2:#b91c1c!important;--green:#f87171!important;--green2:#dc2626!important;
+    --TOM TxP-cyan:#f87171!important;--TOM TxP-blue:#ef4444!important;--TOM TxP-line:rgba(239,68,68,.30)!important;
+  }
+  html,body{
+    background:
+      radial-gradient(ellipse at 15% 0%,rgba(239,68,68,.22),transparent 42%),
+      radial-gradient(ellipse at 85% 20%,rgba(185,28,28,.18),transparent 40%),
+      radial-gradient(ellipse at 50% 100%,rgba(220,38,38,.12),transparent 45%),
+      #080305!important;
+  }
+  .topbar{
+    background:rgba(14,5,8,.88)!important;
+    backdrop-filter:blur(18px)!important;-webkit-backdrop-filter:blur(18px)!important;
+    border-bottom:1px solid rgba(239,68,68,.34)!important;
+    box-shadow:0 8px 32px rgba(0,0,0,.55)!important;
+  }
+  .tb-logo,.logo,.logo-box,.tb-ic,.lg-ic,.ch-avatar,.gi-av,.gc-avatar{
+    border:1.5px solid rgba(239,68,68,.65)!important;
+    box-shadow:0 0 20px rgba(239,68,68,.42)!important;
+    background:#0d0406!important;
+  }
+  .tb-brand span,.brand h1 span,.brand-row h1 span,.brand-sub,.logo-text span,.brand span,.logo span{
+    background:linear-gradient(90deg,#ff6b6b,#ef4444,#fca5a5)!important;
+    -webkit-background-clip:text!important;-webkit-text-fill-color:transparent!important;
+  }
+  .card,.panel,.section-card,.stat-box,.buy-banner,.squad-card,.gc-card{
+    background:rgba(19,7,10,.84)!important;
+    backdrop-filter:blur(14px)!important;-webkit-backdrop-filter:blur(14px)!important;
+    border:1px solid rgba(239,68,68,.26)!important;
+    border-radius:18px!important;
+    box-shadow:0 14px 38px rgba(0,0,0,.58),inset 0 1px 0 rgba(255,150,150,.08)!important;
+  }
+  .field input,.field select,input,select,textarea{
+    background:rgba(9,3,5,.92)!important;
+    border:1px solid rgba(239,68,68,.24)!important;
+    border-radius:12px!important;
+    transition:border-color .2s,box-shadow .2s!important;
+  }
+  .field input:focus,.field select:focus,input:focus,select:focus,textarea:focus{
+    border-color:#ef4444!important;
+    box-shadow:0 0 0 3px rgba(239,68,68,.25)!important;
+    outline:none!important;
+  }
+  .launch-btn,.btn-primary,.btn-gold,button[type="submit"]{
+    background:linear-gradient(135deg,#ef4444 0%,#b91c1c 100%)!important;
+    color:#fff!important;
+    border:1px solid rgba(255,160,160,.30)!important;
+    border-radius:14px!important;
+    box-shadow:0 8px 24px rgba(239,68,68,.42)!important;
+    font-weight:800!important;letter-spacing:.4px!important;
+    transition:transform .15s,box-shadow .2s!important;
+  }
+  .launch-btn:active,.btn-primary:active,button[type="submit"]:active{
+    transform:scale(.98)!important;
+  }
+  .bottom-nav,.bnav{
+    background:rgba(14,5,8,.92)!important;
+    backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important;
+    border-top:1px solid rgba(239,68,68,.30)!important;
+  }
+  .bnav-item.active,.bottom-nav button.active,.bnav button.active{
+    color:#fca5a5!important;
+    background:rgba(239,68,68,.18)!important;
+    border-color:rgba(239,68,68,.45)!important;
+  }
+  .tg-float{
+    right:12px!important;bottom:76px!important;
+    background:linear-gradient(135deg,#ef4444,#991b1b)!important;
+    border:1px solid rgba(255,160,160,.35)!important;
+    box-shadow:0 8px 24px rgba(239,68,68,.4)!important;
+    transform:scale(.86);transform-origin:bottom right;
+  }
+</style>
 </body>
 </html>
